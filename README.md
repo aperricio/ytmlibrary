@@ -1,7 +1,7 @@
 # YT Music para Kodi
 
 <p align="center">
-  ![Icono del complemento YT Music(img/icon.png)
+  ![Icono del complemento YT Music](img/icon.png)
 </p>
 
   <img src="img/qt-dlp.png" alt="qt-dlp" width="500">
