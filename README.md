@@ -4,7 +4,7 @@
   ![Icono del complemento YT Music](/img/icon.png)
 </p>
 
-  <img src="img/qt-dlp.png" alt="qt-dlp" width="500">
+  <img src="img/icon.png" alt="qt-dlp" width="500">
 
 Addon de música para [Kodi](https://kodi.tv) que muestra tu **biblioteca de YouTube Music** (artistas, álbumes y listas de reproducción), permite **buscar** y reproduce siempre la **versión de estudio** de cada canción, no la edición del vídeo musical.
 
